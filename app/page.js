@@ -1,10 +1,35 @@
+"use client";
+
+import Button from "@/components/ui/button";
+import Navbar from "@/components/navbar";
 export default function Home() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center p-24">
-      <div className="z-10 max-w-5xl w-full items-center justify-between font-mono text-sm">
-        <h1 className="text-4xl font-bold mb-8">Admin Panel</h1>
-        <p className="text-lg">Welcome to your admin panel</p>
+    <section className="flex flex-row w-full">
+
+      <div className="w-[10%] p-4">
+        <Navbar />
       </div>
-    </main>
+
+      <div className="flex flex-col p-8  bg-white w-[90%] ">
+        <h1 className="text-5xl  text-left text-black mb-6">
+          Add Food Items
+        </h1>
+
+        <div className="flex gap-4">
+          <Button
+            onClick={() => console.log("Button clicked")}
+            bgColor="bg-white"
+            textColor="text-black"
+            text="Add Category"
+          />
+          <Button
+            onClick={() => console.log("Button clicked")}
+            bgColor="bg-brand"
+            textColor="text-white"
+            text="Add New Item"
+          />
+        </div>
+      </div>
+    </section>
   );
 }
